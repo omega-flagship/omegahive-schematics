@@ -4,6 +4,8 @@
 >
 > Pages about the web UI describe `hive/ui` in omegahive as it was in October 2026; the web UI now lives in its own repository, omegahive-ui.
 >
+> Some linked repositories, including omegahive and omegahive-ui, are not public yet, so those links need access.
+>
 > The Closed apps' pages are in each app's private `-app` repository, and the security material (threat model, launch checklist, findings and hardening backlog) is not public.
 
 Diagrams and schematics for the whole OmegaHive platform. They have four jobs:
