@@ -1,7 +1,7 @@
 # Test map
 > Status key: solid line = a suite that runs today; dashed line = runs only when opted in or with a missing piece supplied. Code refs are to omegahive @ 34b0fb3 unless named.
 
-**What this shows.** Every test suite in the handover, and which components each one covers. Use it to find the tests to run for a change, and to see which components have thin cover.
+**What this shows.** Every test suite in the October 2026 snapshot, and which components each one covers. Use it to find the tests to run for a change, and to see which components have thin cover.
 
 **Who should read it.** Component owners deciding to keep or swap a piece (the tests listed for your card are the contract your replacement must pass), and reviewers. How to run each suite is on [02-how-to-run.md](02-how-to-run.md). The gaps are on [03-gaps.md](03-gaps.md).
 
@@ -43,7 +43,7 @@ flowchart TB
 ```
 
 - **Dashed suites.** The three acceptance files skip unless `HIVE_E2E=1` (`hive/tests/test_acceptance.py:22`). The Autotests are marked legacy and outdated (`Autotests/LEGACY.md:3`) and are not in CI.
-- **File counts** are counts of test files with every omegahive port pull request applied, up to live release f3f4bb8 (the second round adds `port/demo-mode-fix-r2` to `port/lab-pc-band`; `main` after the first round: 323 UI, 150 hive, 48 core, 54 smokes; at the handover: 321 UI, 149 hive, 47 core, 53 smokes), not test counts. Test counts are on [02-how-to-run.md](02-how-to-run.md).
+- **File counts** are counts of test files with every omegahive port pull request applied, up to live release f3f4bb8 (the second round adds `port/demo-mode-fix-r2` to `port/lab-pc-band`; `main` after the first round: 323 UI, 150 hive, 48 core, 54 smokes; in the October 2026 snapshot: 321 UI, 149 hive, 47 core, 53 smokes), not test counts. Test counts are on [02-how-to-run.md](02-how-to-run.md).
 
 ## The suites
 
