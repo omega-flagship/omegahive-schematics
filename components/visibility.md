@@ -32,4 +32,4 @@ Option to evaluate: per-pattern access grants in the style of the DAS `Authoriza
 Keep if a route inventory shows every list and read route filtered, and the event-rule test stays green.
 
 ## Read next
-[05-governance/03-visibility-and-privacy](../05-governance/03-visibility-and-privacy.md), [01-system/02-hive-server-map](../01-system/02-hive-server-map.md), [08-reviewers/02-invariants, I-V](../08-reviewers/02-invariants.md#i-v-visibility-and-privacy), [08-reviewers/03-review-checklists, privacy](../08-reviewers/03-review-checklists.md#2-visibility-and-personal-privacy), 09-security-and-launch/02-launch-readiness-checklist, privacy (in the private omegahive-security repo; ask Kabir).
+[05-governance/03-visibility-and-privacy](../05-governance/03-visibility-and-privacy.md), [01-system/02-hive-server-map](../01-system/02-hive-server-map.md), [08-reviewers/02-invariants, I-V](../08-reviewers/02-invariants.md#i-v-visibility-and-privacy), [08-reviewers/03-review-checklists, privacy](../08-reviewers/03-review-checklists.md#2-visibility-and-personal-privacy), 09-security-and-launch/02-launch-readiness-checklist, privacy (not public).

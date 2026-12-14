@@ -91,7 +91,7 @@ flowchart LR
 
 ## For each kind of reviewer
 
-The component cards are in [`components/`](../components/); the test map is in [`10-testing/`](../10-testing/); the threat model is 01-threat-model.md (in the private omegahive-security repo; ask Kabir).
+The component cards are in [`components/`](../components/); the test map is in [`10-testing/`](../10-testing/); the threat model is 01-threat-model.md (not public).
 
 ### Architecture
 
@@ -102,7 +102,7 @@ The component cards are in [`components/`](../components/); the test map is in [
 ### Security
 
 - **Look at:** the public gate, guards and visibility on every new route; the policy gate on every new skill or tool; what reaches a mind's environment; any new egress; the sandbox's fail-closed start; capability and confirm binding; secrets in the diff.
-- **Pages:** [04-request-lifecycle.md](../01-system/04-request-lifecycle.md), all of [05-governance/](../05-governance/), [02-supervisor-drivers-sandbox.md](../03-minds/02-supervisor-drivers-sandbox.md), [03-modules.md](../03-minds/03-modules.md), 03-hardening-for-launch.md (in the private omegahive-security repo; ask Kabir), the threat model.
+- **Pages:** [04-request-lifecycle.md](../01-system/04-request-lifecycle.md), all of [05-governance/](../05-governance/), [02-supervisor-drivers-sandbox.md](../03-minds/02-supervisor-drivers-sandbox.md), [03-modules.md](../03-minds/03-modules.md), 03-hardening-for-launch.md (not public), the threat model.
 - **Tests:** `hive/tests/test_sso_and_budgets.py`, `test_visibility.py`, `test_five_way_decisions.py`, `test_policy_hive_skills.py`, `test_mind_sandbox.py`, `test_mind_sandbox_linux.py`, `test_local_only_egress.py`, `test_program_actions.py`, `test_program_confirm.py`, `test_app_pins.py`.
 - **Invariant groups:** I-D, I-V, I-A, I-I, I-MD, I-G3.
 

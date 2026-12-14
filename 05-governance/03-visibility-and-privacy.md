@@ -106,7 +106,7 @@ The consent route itself is not behind the switch. Only the capability issue is.
 ## Intended shape and upgrade path
 
 - **Built: tiers and the floor.** Visibility tiers, admin sight, and "not found" for hidden things. This is the transparency floor: no true secrets, privacy as opaque by default with deliberate access. Source: `docs/theory/governance-and-gating.md:156-164`.
-- **Built: the two audit gaps are closed.** (a) A public or shared personal mind's Health idle record and (b) a mind export carrying the person's private conversation were readable without explicit audit; both now follow the person's transcript or an explicit audit (*(idle-minds r2.5 PR)*; K65 and K66 in FINDINGS.md (in the private omegahive-security repo; ask Kabir), marked fixed).
+- **Built: the two audit gaps are closed.** (a) A public or shared personal mind's Health idle record and (b) a mind export carrying the person's private conversation were readable without explicit audit; both now follow the person's transcript or an explicit audit (*(idle-minds r2.5 PR)*; K65 and K66 in FINDINGS.md (not public), marked fixed).
 - **Intended: access receipts.** When an admin audit lifts a filter, the owner sees a receipt. Source: `governance-and-gating.md:166`. Today, `?include=personal` lifts the filter without any owner-visible record. None was found in `visibility.py` or `app.py:280-284`.
 - **Built, off: operation-bound consent.** Copy-apply consent ships exactly this frame, and the switch is off by default. Source: `governance-and-gating.md:145-152`.
 - **Intended: one shared consent object.** Extracted from the copy-apply code, with a precedence check. Source: `governance-and-gating.md:154`.

@@ -142,7 +142,7 @@ Every change uses list 0. Then add the lists for the paths it touches. An item t
 
 - [ ] Every claim about current behaviour cites a file and line that was read.
 - [ ] "Built" names a test; "live" names a live receipt kept apart from mock or replay demos.
-- [ ] Status, features and these schematics agree, or the disagreement is listed as a finding (03-hardening-for-launch.md (in the private omegahive-security repo; ask Kabir)).
+- [ ] Status, features and these schematics agree, or the disagreement is listed as a finding (03-hardening-for-launch.md (not public)).
 - [ ] Counts are computed from the artifact, not typed by hand.
 
 ## Intended shape and upgrade path

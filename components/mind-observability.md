@@ -31,4 +31,4 @@ No direct equivalent known to this author.
 Keep if traces never carry personal-turn content, archives are readable after rotation, and the idle monitor stays a question, never a limit, with a personal mind's record readable only by its person or an explicit audit.
 
 ## Read next
-[03-minds/01-mind-runtime](../03-minds/01-mind-runtime.md), [01-system/03-state-and-storage](../01-system/03-state-and-storage.md), 09-security-and-launch/02-launch-readiness-checklist, observability (in the private omegahive-security repo; ask Kabir), [10-testing/03-gaps](../10-testing/03-gaps.md).
+[03-minds/01-mind-runtime](../03-minds/01-mind-runtime.md), [01-system/03-state-and-storage](../01-system/03-state-and-storage.md), 09-security-and-launch/02-launch-readiness-checklist, observability (not public), [10-testing/03-gaps](../10-testing/03-gaps.md).

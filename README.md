@@ -30,7 +30,7 @@ Where each upstream piece comes from, with licences and papers: [Lineage and ack
 | [components](components/) | One card per component: contract, tests, known issues, swap point, keep criteria |
 | [07-upgrade-path](07-upgrade-path/) | The intended evolution in order, the swap seams, and the hardening backlog |
 | [08-reviewers](08-reviewers/) | How to review, the invariants, per-area checklists |
-| 09-security-and-launch (in the private omegahive-security repo; ask Kabir) | Threat model, launch-readiness checklist, and the ownership and evidence matrix |
+| 09-security-and-launch (not public) | Threat model, launch-readiness checklist, and the ownership and evidence matrix |
 | [10-testing](10-testing/) | Test map, how to run every suite, and the gaps |
 
 ## Where to find each job

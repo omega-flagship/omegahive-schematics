@@ -30,4 +30,4 @@ Option to evaluate: signing pin sets with a per-hive key and anchoring them on A
 Keep if `HIVE_APP_PINS_REQUIRED=1` is on for launch, and one guided step sets pin, swarm, home and grants together.
 
 ## Read next
-[06-apps/02-app-lifecycle](../06-apps/02-app-lifecycle.md), [06-apps/03-connect-a-new-app](../06-apps/03-connect-a-new-app.md), 09-security-and-launch/01-threat-model, TB3 (in the private omegahive-security repo; ask Kabir), [08-reviewers/03-review-checklists, apps](../08-reviewers/03-review-checklists.md#9-apps-and-the-programs-contract), 09-security-and-launch/02-launch-readiness-checklist (in the private omegahive-security repo; ask Kabir).
+[06-apps/02-app-lifecycle](../06-apps/02-app-lifecycle.md), [06-apps/03-connect-a-new-app](../06-apps/03-connect-a-new-app.md), 09-security-and-launch/01-threat-model, TB3 (not public), [08-reviewers/03-review-checklists, apps](../08-reviewers/03-review-checklists.md#9-apps-and-the-programs-contract), 09-security-and-launch/02-launch-readiness-checklist (not public).

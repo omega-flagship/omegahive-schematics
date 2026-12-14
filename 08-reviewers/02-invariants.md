@@ -1,7 +1,7 @@
 # Invariants
 > Status key: solid line = built; dashed line = intended, not finished. Code refs are to omegahive @ 34b0fb3 unless named.
 
-**What this shows.** The rules that must always hold, collected from the "For reviewers" section of every page in this repo. Each has an id, the code that enforces it, and the test that guards it. A rule with no test is marked **unguarded**. A rule the code is known to break today is marked **known violation**, with its finding number from 03-hardening-for-launch.md (in the private omegahive-security repo; ask Kabir).
+**What this shows.** The rules that must always hold, collected from the "For reviewers" section of every page in this repo. Each has an id, the code that enforces it, and the test that guards it. A rule with no test is marked **unguarded**. A rule the code is known to break today is marked **known violation**, with its finding number from 03-hardening-for-launch.md (not public).
 
 **Who should read it.** Every reviewer, before approving a change in the area. Owners swapping a component: the "Must not break" lists on [02-swap-seams.md](../07-upgrade-path/02-swap-seams.md) point here by id.
 
@@ -226,7 +226,7 @@ flowchart LR
 
 ## Intended shape and upgrade path
 
-- **Every "unguarded" row gets a test.** The P0 and P1 items in 03-hardening-for-launch.md (in the private omegahive-security repo; ask Kabir) list the guards to write first.
+- **Every "unguarded" row gets a test.** The P0 and P1 items in 03-hardening-for-launch.md (not public) list the guards to write first.
 - **Every "known violation" row is fixed or ruled** before launch.
 - **Intended invariants arrive with their features**: reach rules, co-sign quorums, access receipts, chained logs and trust-discounted federation each add rows here when built ([05-intended-governance.md](../05-governance/05-intended-governance.md), [04-federation.md](../04-knowledge/04-federation.md)).
 

@@ -8,7 +8,7 @@ The gate does **not** yet see every skill. Two bypasses are built today:
 - **Local skip list.** A native mind's loop runs the skills in `LOCAL_ALLOW` without asking the gate at all: `send`, `send-hive-to`, `wait`, `pin`, `query`, `remember`, `episodes`, `hive-publish`, `hive-query`, `hive-belief`, `hive-goals`, `hive-goal-claim`, `hive-goal-done`, `hive-goal-fail`, `hive-goal-create`, `hive-shares` and `hive-revision-part` (`modules/hive/src/hive_commons.py:932-956`). A deny or ask rule on these is never consulted for that loop (K10).
 - **Unknown skills default to allow.** A skill that matches no rule and no default list is allowed (`hive/core/policy.py:219`), so a new side-effecting module skill runs unless its owner adds an ask rule (K30).
 
-Universal gating is a launch requirement (K10, K30); see FINDINGS.md (in the private omegahive-security repo; ask Kabir) and 03-hardening-for-launch.md (in the private omegahive-security repo; ask Kabir).
+Universal gating is a launch requirement (K10, K30); see FINDINGS.md (not public) and 03-hardening-for-launch.md (not public).
 
 
 ## Where it lives
@@ -39,4 +39,4 @@ Options to evaluate: policy rules and approvals as atoms (the V2 governance draf
 Keep if every effect path (skills, app actions, Code, MCP tools) is shown to pass through `authorize` or `decide`, and approvals cannot be replayed for a changed binding.
 
 ## Read next
-[05-governance/01-permissions-and-policy](../05-governance/01-permissions-and-policy.md), [05-governance/05-intended-governance](../05-governance/05-intended-governance.md), [07-upgrade-path/02-swap-seams, policy engine](../07-upgrade-path/02-swap-seams.md#8-the-policy-engine), 07-upgrade-path/03-hardening-for-launch (in the private omegahive-security repo; ask Kabir), [08-reviewers/02-invariants, I-A](../08-reviewers/02-invariants.md#i-a-governance), [08-reviewers/03-review-checklists, policy](../08-reviewers/03-review-checklists.md#3-policy-approvals-and-capabilities), [10-testing/04-e2e-scenarios, scenario 4](../10-testing/04-e2e-scenarios.md#4-approval-round-trip-in-the-browser).
+[05-governance/01-permissions-and-policy](../05-governance/01-permissions-and-policy.md), [05-governance/05-intended-governance](../05-governance/05-intended-governance.md), [07-upgrade-path/02-swap-seams, policy engine](../07-upgrade-path/02-swap-seams.md#8-the-policy-engine), 07-upgrade-path/03-hardening-for-launch (not public), [08-reviewers/02-invariants, I-A](../08-reviewers/02-invariants.md#i-a-governance), [08-reviewers/03-review-checklists, policy](../08-reviewers/03-review-checklists.md#3-policy-approvals-and-capabilities), [10-testing/04-e2e-scenarios, scenario 4](../10-testing/04-e2e-scenarios.md#4-approval-round-trip-in-the-browser).

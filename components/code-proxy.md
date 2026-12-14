@@ -32,4 +32,4 @@ No direct equivalent known to this author.
 Keep if the service release check runs on every rollout, and the allow-list is reviewed against the service's routes each release.
 
 ## Read next
-[06-apps/03-connect-a-new-app](../06-apps/03-connect-a-new-app.md), [05-governance/01-permissions-and-policy](../05-governance/01-permissions-and-policy.md), 09-security-and-launch/01-threat-model, TB5 (in the private omegahive-security repo; ask Kabir), 09-security-and-launch/02-launch-readiness-checklist, isolation (in the private omegahive-security repo; ask Kabir), [10-testing/01-test-map](../10-testing/01-test-map.md#components-and-their-tests).
+[06-apps/03-connect-a-new-app](../06-apps/03-connect-a-new-app.md), [05-governance/01-permissions-and-policy](../05-governance/01-permissions-and-policy.md), 09-security-and-launch/01-threat-model, TB5 (not public), 09-security-and-launch/02-launch-readiness-checklist, isolation (not public), [10-testing/01-test-map](../10-testing/01-test-map.md#components-and-their-tests).

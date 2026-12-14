@@ -2,7 +2,7 @@
 > Seam-register card. Code refs are to `omegahive` @ 34b0fb3 unless another repo is named. Back to the [register](README.md).
 
 ## What it does
-The path for the hive's configured model and embedding calls. It is not an egress boundary: a module skill can open its own network connection, which the gateway never sees and only the OS sandbox (opt-in today) stops (K27; [sandbox](sandbox.md); launch items ISO3 and PRI5 in the checklist (in the private omegahive-security repo; ask Kabir)). Minds call an OpenAI-compatible endpoint with their own hive token. The gateway picks the provider from the mind's `provider/model`, injects the key, meters tokens and cost, enforces budgets and the local-only rule for those calls, and never hands keys to minds. `mock/echo` lets a hive run with no provider.
+The path for the hive's configured model and embedding calls. It is not an egress boundary: a module skill can open its own network connection, which the gateway never sees and only the OS sandbox (opt-in today) stops (K27; [sandbox](sandbox.md); launch items ISO3 and PRI5 in the checklist (not public)). Minds call an OpenAI-compatible endpoint with their own hive token. The gateway picks the provider from the mind's `provider/model`, injects the key, meters tokens and cost, enforces budgets and the local-only rule for those calls, and never hands keys to minds. `mock/echo` lets a hive run with no provider.
 
 Upstream: [LLM organ](https://github.com/PhysixSNET/omegahive-start-here/blob/main/ACKNOWLEDGEMENTS.md#llm-organ).
 
@@ -15,7 +15,7 @@ Upstream: [LLM organ](https://github.com/PhysixSNET/omegahive-start-here/blob/ma
 ## Contract at its edge
 - **Request:** OpenAI chat-completions body. The host sets `max_tokens` to 4096 when absent so the reservation is a true worst case (`app.py:2067-2068`).
 - **Model id:** `<provider>/<model>` (`gateway.py:58` `split_model`).
-- **Settings:** `HIVE_LOCAL_ONLY_SWARMS` (`gateway.py:232`), `HIVE_ALLOW_UNPRICED` (`gateway.py:302`; fails closed today, see K12 in FINDINGS.md (in the private omegahive-security repo; ask Kabir)), provider key variables named per provider, `HIVE_MEDIA_ROUTE`.
+- **Settings:** `HIVE_LOCAL_ONLY_SWARMS` (`gateway.py:232`), `HIVE_ALLOW_UNPRICED` (`gateway.py:302`; fails closed today, see K12 in FINDINGS.md (not public)), provider key variables named per provider, `HIVE_MEDIA_ROUTE`.
 - **Errors:** `GatewayError` with status and code, for example 403 `egress_refused`.
 
 ## Status and known issues
@@ -34,4 +34,4 @@ Options to evaluate: SingularityNET platform AI services, reached through the ma
 Keep if every paid call path goes through `estimate`, reservation and settle (no direct provider calls elsewhere), and local-only refusal is tested for every provider.
 
 ## Read next
-[05-governance/02-budgets-and-spend](../05-governance/02-budgets-and-spend.md), [03-minds/03-modules](../03-minds/03-modules.md), [01-system/04-request-lifecycle](../01-system/04-request-lifecycle.md), [03-minds/05-models-and-gateway](../03-minds/05-models-and-gateway.md), [07-upgrade-path/02-swap-seams, gateway](../07-upgrade-path/02-swap-seams.md#7-the-model-gateway), 09-security-and-launch/01-threat-model, TB6 (in the private omegahive-security repo; ask Kabir), [08-reviewers/02-invariants, I-G](../08-reviewers/02-invariants.md#i-g-spend-and-models), [08-reviewers/03-review-checklists, models](../08-reviewers/03-review-checklists.md#4-models-gateway-and-spend).
+[05-governance/02-budgets-and-spend](../05-governance/02-budgets-and-spend.md), [03-minds/03-modules](../03-minds/03-modules.md), [01-system/04-request-lifecycle](../01-system/04-request-lifecycle.md), [03-minds/05-models-and-gateway](../03-minds/05-models-and-gateway.md), [07-upgrade-path/02-swap-seams, gateway](../07-upgrade-path/02-swap-seams.md#7-the-model-gateway), 09-security-and-launch/01-threat-model, TB6 (not public), [08-reviewers/02-invariants, I-G](../08-reviewers/02-invariants.md#i-g-spend-and-models), [08-reviewers/03-review-checklists, models](../08-reviewers/03-review-checklists.md#4-models-gateway-and-spend).

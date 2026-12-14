@@ -34,4 +34,4 @@ No direct equivalent known to this author.
 Keep if launch runs one hive process per data folder, and a slow browser cannot hold memory (queue release test).
 
 ## Read next
-[01-system/04-request-lifecycle](../01-system/04-request-lifecycle.md), [05-governance/03-visibility-and-privacy](../05-governance/03-visibility-and-privacy.md), [08-reviewers/02-invariants, I-V](../08-reviewers/02-invariants.md#i-v-visibility-and-privacy), 09-security-and-launch/01-threat-model, TB1 (in the private omegahive-security repo; ask Kabir), [10-testing/01-test-map](../10-testing/01-test-map.md#components-and-their-tests).
+[01-system/04-request-lifecycle](../01-system/04-request-lifecycle.md), [05-governance/03-visibility-and-privacy](../05-governance/03-visibility-and-privacy.md), [08-reviewers/02-invariants, I-V](../08-reviewers/02-invariants.md#i-v-visibility-and-privacy), 09-security-and-launch/01-threat-model, TB1 (not public), [10-testing/01-test-map](../10-testing/01-test-map.md#components-and-their-tests).

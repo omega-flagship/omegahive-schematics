@@ -3,7 +3,7 @@
 
 **What this shows.** What the green numbers on [02-how-to-run.md](02-how-to-run.md) do not prove. Read it before you call anything "tested". The scenarios that close the biggest gaps first are on [04-e2e-scenarios.md](04-e2e-scenarios.md).
 
-**Who should read it.** Whoever signs off a launch, and every component owner. The launch checklist items these gaps feed are TST3 to TST8 in the checklist (in the private omegahive-security repo; ask Kabir).
+**Who should read it.** Whoever signs off a launch, and every component owner. The launch checklist items these gaps feed are TST3 to TST8 in the checklist (not public).
 
 ## The short version
 
