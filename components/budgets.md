@@ -17,7 +17,7 @@ Spending limits at every level: hive, swarm, mind, key and person. Every paid ca
 - **Reservation states:** reserved, dispatched, unknown, settled; unknown holds expire after 24 h at their held worst case (`app.py:202-211`, `cost_reservations.py:329`).
 
 ## Status and known issues
-**Built.** `STATUS.md:37`. Spend is not activity: recording a paid call moves only `spent_usd`, never `last_active_at` or the idle signal `last_input_at`, so a mind spending with nothing coming in still idle-sleeps on its `idle_sleep_minutes` and is noticed by Health (`hive/core/hive.py:1811-1823` in the omegahive pull request `port/idle-minds`; live since the handover snapshot). Before, every paid call counted as activity. See [mind observability](mind-observability.md).
+**Built.** `STATUS.md:37`. Spend is not activity: recording a paid call moves only `spent_usd`, never `last_active_at` or the idle signal `last_input_at`, so a mind spending with nothing coming in still idle-sleeps on its `idle_sleep_minutes` and is noticed by Health (`hive/core/hive.py:1811-1823` in the omegahive pull request `port/idle-minds`; live since the October 2026 snapshot). Before, every paid call counted as activity. See [mind observability](mind-observability.md).
 
 ## Tests that guard it
 `hive/tests/test_sso_and_budgets.py`, `test_auto_budgets.py`, `test_limits_auto.py`, `test_budget_review_fixes.py`, `test_cost_reservations.py`, `test_reservation_resolvable.py`, `test_person_allowance.py`, `test_drift_guards.py` (spend); `test_idle_minds.py` (spend is not input, with the `port/idle-minds` pull request).

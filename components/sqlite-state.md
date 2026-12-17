@@ -32,4 +32,4 @@ Option to evaluate: making the AtomSpace the state of record (the V2 body direct
 Keep if the launch load fits one host, backups and restore are tested with WAL, and the exclusive lock is shown to block a second process.
 
 ## Read next
-[01-system/03-state-and-storage](../01-system/03-state-and-storage.md), [01-system/02-hive-server-map](../01-system/02-hive-server-map.md), [08-reviewers/02-invariants, I-S](../08-reviewers/02-invariants.md#i-s-state-and-storage), 09-security-and-launch/02-launch-readiness-checklist, data and backup (in the private omegahive-security repo; ask Kabir), [10-testing/04-e2e-scenarios, scenario 5](../10-testing/04-e2e-scenarios.md#5-shared-beliefs-survive-a-crash-and-a-restore).
+[01-system/03-state-and-storage](../01-system/03-state-and-storage.md), [01-system/02-hive-server-map](../01-system/02-hive-server-map.md), [08-reviewers/02-invariants, I-S](../08-reviewers/02-invariants.md#i-s-state-and-storage), 09-security-and-launch/02-launch-readiness-checklist, data and backup (not public), [10-testing/04-e2e-scenarios, scenario 5](../10-testing/04-e2e-scenarios.md#5-shared-beliefs-survive-a-crash-and-a-restore).

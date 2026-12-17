@@ -6,8 +6,8 @@ One row per component of OmegaHive. Each card says what the part does, where it 
 - **Status:** **built** = in the code and live or tested; **partial** = built in part, opt-in, held or unverified; **intended** = designed, not built. Card text says which parts are which, with the source.
 - **Tier:** **open** = Apache-2.0 code in `omegahive`. **Seam to closed** = an open seam whose other side is a closed-tier repo or folder; those internals are described in that repo's own `docs/schematics/`, not here.
 - **Swap point:** **yes** = there is a defined edge a replacement can meet today; **no** = the part is cross-cutting or part of the core model, so a swap first needs a new seam.
-- **Owners:** every card starts unassigned; the ownership and evidence matrix (in the private omegahive-security repo; ask Kabir) lists each card's dependencies, sign-off role and evidence location.
-- **Known issues:** each card links `STATUS.md` in `omegahive`. K-numbers (K1 to K66) are the code and doc findings in 07-upgrade-path/FINDINGS.md (in the private omegahive-security repo; ask Kabir), grouped by severity on 03-hardening-for-launch.md (in the private omegahive-security repo; ask Kabir).
+- **Owners:** every card starts unassigned; the ownership and evidence matrix (not public) lists each card's dependencies, sign-off role and evidence location.
+- **Known issues:** each card links `STATUS.md` in `omegahive`. K-numbers (K1 to K66) are the code and doc findings in 07-upgrade-path/FINDINGS.md (not public), grouped by severity on 03-hardening-for-launch.md (not public).
 
 ## Register
 
@@ -50,4 +50,4 @@ One row per component of OmegaHive. Each card says what the part does, where it 
 | Federation | Moving a mind between hives today; hive-to-hive intended | Open | intended (move partial) | export, import, settle routes; intended signed belief bundles | yes (open design) | [federation](federation.md) |
 
 ## Where the diagrams are
-Schematics sections: [01-system](../01-system/), [02-ask-and-ui](../02-ask-and-ui/), [03-minds](../03-minds/), [04-knowledge](../04-knowledge/), [05-governance](../05-governance/), [06-apps](../06-apps/), [07-upgrade-path](../07-upgrade-path/), [08-reviewers](../08-reviewers/), 09-security-and-launch (in the private omegahive-security repo; ask Kabir), [10-testing](../10-testing/). Read [`LEGEND.md`](../LEGEND.md) first.
+Schematics sections: [01-system](../01-system/), [02-ask-and-ui](../02-ask-and-ui/), [03-minds](../03-minds/), [04-knowledge](../04-knowledge/), [05-governance](../05-governance/), [06-apps](../06-apps/), [07-upgrade-path](../07-upgrade-path/), [08-reviewers](../08-reviewers/), 09-security-and-launch (not public), [10-testing](../10-testing/). Read [`LEGEND.md`](../LEGEND.md) first.

@@ -29,4 +29,4 @@ No direct equivalent known to this author.
 Keep if an S3 store is tested end to end before it is used, and digests are checked on every read.
 
 ## Read next
-[01-system/03-state-and-storage](../01-system/03-state-and-storage.md), [05-governance/02-budgets-and-spend](../05-governance/02-budgets-and-spend.md), [03-minds/05-models-and-gateway](../03-minds/05-models-and-gateway.md), 09-security-and-launch/01-threat-model, at rest (in the private omegahive-security repo; ask Kabir), [10-testing/01-test-map](../10-testing/01-test-map.md#components-and-their-tests).
+[01-system/03-state-and-storage](../01-system/03-state-and-storage.md), [05-governance/02-budgets-and-spend](../05-governance/02-budgets-and-spend.md), [03-minds/05-models-and-gateway](../03-minds/05-models-and-gateway.md), 09-security-and-launch/01-threat-model, at rest (not public), [10-testing/01-test-map](../10-testing/01-test-map.md#components-and-their-tests).

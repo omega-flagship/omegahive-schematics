@@ -18,7 +18,7 @@ The text and voice Ask on every page. The host routes a request to a swarm's coo
 - **Settings:** `HIVE_ASK_CONDUCTOR`, `HIVE_ASK_CONDUCTOR_MODEL`, `HIVE_ASK_CONDUCTOR_TURN_USD`, `HIVE_ASK_MEMORY`, `HIVE_ASK_TIMEOUT_SECONDS` (`conductor.py:71-95`, `ask.py:120`).
 
 ## Status and known issues
-**Built**, conductor off by default. `STATUS.md:28-29`. Personal-mind turns require the conductor and keep no content on the host (`ask.py:24-31`). Live since the handover snapshot and brought here by the omegahive pull requests `port/surface-followups-r4` and `port/demo-mode-fix`: the thread line calls a mind the orchestrator only when it is the swarm's coordinator (the follow-up noted in FEATURES PM23), and the Tasks page's filters and open tasks reach the Ask.
+**Built**, conductor off by default. `STATUS.md:28-29`. Personal-mind turns require the conductor and keep no content on the host (`ask.py:24-31`). Live since the October 2026 snapshot and brought here by the omegahive pull requests `port/surface-followups-r4` and `port/demo-mode-fix`: the thread line calls a mind the orchestrator only when it is the swarm's coordinator (the follow-up noted in FEATURES PM23), and the Tasks page's filters and open tasks reach the Ask.
 
 ## Tests that guard it
 `hive/tests/test_ask.py`, `test_ask_conductor.py`, `test_ask_intents.py`, `test_ask_memory.py`, `test_personal_ask_control.py`, `test_personal_mind*.py`; UI tests in `hive/ui/src/features/ask/*.test.ts`.

@@ -127,8 +127,8 @@ Each row is intended unless it says "built". "Depends on" names the stage or ite
 | First CI run, recorded | Done: runs and passes on GitHub Actions (omegahive PR #3) | `.github/workflows/ci.yml:1-15` | — |
 | End-to-end tests across features | Limited; pieces lived together about a week | `STATUS.md:74` | — |
 | A zero-authority shadow hive on a scratch data folder | Acceptance ladder L0 to L3 | `docs/theory/governance-and-gating.md:193-195` | — |
-| Demo mode brought up to date | Fixed by the live demo fixes since the handover snapshot (omegahive pull requests `port/demo-mode-fix`, `port/surface-followups-r4`) | `STATUS.md:77` (as handed over) | — |
-| P0 findings fixed or ruled | Open | 03-hardening-for-launch.md (in the private omegahive-security repo; ask Kabir) | — |
+| Demo mode brought up to date | Fixed by the live demo fixes since the October 2026 snapshot (omegahive pull requests `port/demo-mode-fix`, `port/surface-followups-r4`) | `STATUS.md:77` (October 2026 snapshot) | — |
+| P0 findings fixed or ruled | Open | 03-hardening-for-launch.md (not public) | — |
 
 ### S1 Core modularity (written order)
 

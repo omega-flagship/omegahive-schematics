@@ -1,8 +1,12 @@
 # OmegaHive schematics
 
-> **Not yet reviewed.** This is handover material from PhysixSNET, published as received on 2026-10-23 so the review can happen in the open. Links still point to the original PhysixSNET repositories, which are private. The review and the fixes are tracked in this repository's issues.
+> This documentation describes the platform as of October 2026 and may be out of date in places. The code is the source of truth.
 >
-> The Closed apps' pages are now in each app's private `-app` repository, and the security material (threat model, launch checklist, findings and hardening backlog) is in the private `omegahive-security` repository. Ask Kabir for access.
+> Pages about the web UI describe `hive/ui` in omegahive as it was in October 2026; the web UI now lives in its own repository, omegahive-ui.
+>
+> Some linked repositories, including omegahive and omegahive-ui, are not public yet, so those links need access.
+>
+> The Closed apps' pages are in each app's private `-app` repository, and the security material (threat model, launch checklist, findings and hardening backlog) is not public.
 
 Diagrams and schematics for the whole OmegaHive platform. They have four jobs:
 
@@ -28,7 +32,7 @@ Where each upstream piece comes from, with licences and papers: [Lineage and ack
 | [components](components/) | One card per component: contract, tests, known issues, swap point, keep criteria |
 | [07-upgrade-path](07-upgrade-path/) | The intended evolution in order, the swap seams, and the hardening backlog |
 | [08-reviewers](08-reviewers/) | How to review, the invariants, per-area checklists |
-| 09-security-and-launch (in the private omegahive-security repo; ask Kabir) | Threat model, launch-readiness checklist, and the ownership and evidence matrix |
+| 09-security-and-launch (not public) | Threat model, launch-readiness checklist, and the ownership and evidence matrix |
 | [10-testing](10-testing/) | Test map, how to run every suite, and the gaps |
 
 ## Where to find each job

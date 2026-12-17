@@ -28,4 +28,4 @@ Option to evaluate: the society layer of the Omega V2 design (closed tier) for h
 Decide before launch whether it stays off. Turning it on needs a live run with the sandbox on.
 
 ## Read next
-[03-minds/01-mind-runtime](../03-minds/01-mind-runtime.md), [capability tokens and delegation](capability-tokens-and-delegation.md), [03-minds/02-supervisor-drivers-sandbox](../03-minds/02-supervisor-drivers-sandbox.md), 09-security-and-launch/01-threat-model, TB4 (in the private omegahive-security repo; ask Kabir), [08-reviewers/02-invariants, I-M](../08-reviewers/02-invariants.md#i-m-minds-and-the-supervisor).
+[03-minds/01-mind-runtime](../03-minds/01-mind-runtime.md), [capability tokens and delegation](capability-tokens-and-delegation.md), [03-minds/02-supervisor-drivers-sandbox](../03-minds/02-supervisor-drivers-sandbox.md), 09-security-and-launch/01-threat-model, TB4 (not public), [08-reviewers/02-invariants, I-M](../08-reviewers/02-invariants.md#i-m-minds-and-the-supervisor).

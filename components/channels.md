@@ -33,4 +33,4 @@ No direct equivalent known to this author.
 Keep the hive channel as is. For any other channel at launch, require a fresh test run against this hive and a policy review, because it leaves the hive's boundary.
 
 ## Read next
-[03-minds/04-channels-and-external-members](../03-minds/04-channels-and-external-members.md), [03-minds/03-modules](../03-minds/03-modules.md), 09-security-and-launch/01-threat-model, TB8 (in the private omegahive-security repo; ask Kabir), 07-upgrade-path/FINDINGS, K60 to K62 (in the private omegahive-security repo; ask Kabir), [10-testing/01-test-map](../10-testing/01-test-map.md#components-and-their-tests).
+[03-minds/04-channels-and-external-members](../03-minds/04-channels-and-external-members.md), [03-minds/03-modules](../03-minds/03-modules.md), 09-security-and-launch/01-threat-model, TB8 (not public), 07-upgrade-path/FINDINGS, K60 to K62 (not public), [10-testing/01-test-map](../10-testing/01-test-map.md#components-and-their-tests).

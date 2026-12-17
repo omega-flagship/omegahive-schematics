@@ -1,7 +1,7 @@
 # End-to-end scenarios to add first
 > These are proposals. None of them exists as a default-run test today. Code refs are to omegahive @ 34b0fb3 unless named.
 
-**What this shows.** The end-to-end scenarios that would close the largest [testing gaps](03-gaps.md) and the open launch risks (in the private omegahive-security repo; ask Kabir), in the order to build them, then the [capacity scenarios](#capacity-scenarios-workload-to-be-chosen) a launch also needs.
+**What this shows.** The end-to-end scenarios that would close the largest [testing gaps](03-gaps.md) and the open launch risks (not public), in the order to build them, then the [capacity scenarios](#capacity-scenarios-workload-to-be-chosen) a launch also needs.
 
 **Who should read it.** Whoever builds the test harness for the launch, and component owners whose card a scenario touches.
 

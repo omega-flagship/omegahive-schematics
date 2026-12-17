@@ -34,4 +34,4 @@ Option to evaluate: publishing hive tools as services through the SingularityNET
 Keep if the generated `MCP_S3.md` matches `tools/list` byte for byte in CI, and every tool passes through the same policy gate as the native skill.
 
 ## Read next
-[03-minds/04-channels-and-external-members](../03-minds/04-channels-and-external-members.md), [05-governance/01-permissions-and-policy](../05-governance/01-permissions-and-policy.md), 09-security-and-launch/01-threat-model, TB7 (in the private omegahive-security repo; ask Kabir), [10-testing/01-test-map](../10-testing/01-test-map.md#components-and-their-tests).
+[03-minds/04-channels-and-external-members](../03-minds/04-channels-and-external-members.md), [05-governance/01-permissions-and-policy](../05-governance/01-permissions-and-policy.md), 09-security-and-launch/01-threat-model, TB7 (not public), [10-testing/01-test-map](../10-testing/01-test-map.md#components-and-their-tests).

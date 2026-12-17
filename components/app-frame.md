@@ -31,4 +31,4 @@ No direct equivalent.
 Keep if a browser test shows the frame cannot reach the host origin, storage or network beyond the CSP, and every op is rate-limited and identity-bound.
 
 ## Read next
-[02-ask-and-ui/03-app-frame-bridge](../02-ask-and-ui/03-app-frame-bridge.md), [06-apps/01-programs-contract](../06-apps/01-programs-contract.md), 09-security-and-launch/01-threat-model, TB2 (in the private omegahive-security repo; ask Kabir), [08-reviewers/03-review-checklists, UI](../08-reviewers/03-review-checklists.md#10-ui-experiences-and-the-app-frame), [10-testing/01-test-map](../10-testing/01-test-map.md#components-and-their-tests).
+[02-ask-and-ui/03-app-frame-bridge](../02-ask-and-ui/03-app-frame-bridge.md), [06-apps/01-programs-contract](../06-apps/01-programs-contract.md), 09-security-and-launch/01-threat-model, TB2 (not public), [08-reviewers/03-review-checklists, UI](../08-reviewers/03-review-checklists.md#10-ui-experiences-and-the-app-frame), [10-testing/01-test-map](../10-testing/01-test-map.md#components-and-their-tests).

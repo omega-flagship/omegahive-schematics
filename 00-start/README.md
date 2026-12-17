@@ -41,7 +41,7 @@ flowchart TB
 In one paragraph:
 - **The hive** is one server process. People reach it through the web UI and the Ask.
 - **Personal minds.** Each person has a personal mind inside the hive that represents them.
-- **Native minds** run as separate processes. They talk to the hive over the agent hub, publish and query beliefs in their swarm's shared MeTTa commons, and make their model and embedding calls through the hive's gateway, which enforces budgets. That holds for the hive's configured model and embedding clients only: a module a mind loads (web search, vision) can open its own network connections, which the gateway never sees. Only the OS sandbox stops those, and it is opt-in today (K27; see [isolation](../05-governance/04-isolation.md) and launch items ISO3 and PRI5 in the checklist (in the private omegahive-security repo; ask Kabir)).
+- **Native minds** run as separate processes. They talk to the hive over the agent hub, publish and query beliefs in their swarm's shared MeTTa commons, and make their model and embedding calls through the hive's gateway, which enforces budgets. That holds for the hive's configured model and embedding clients only: a module a mind loads (web search, vision) can open its own network connections, which the gateway never sees. Only the OS sandbox stops those, and it is opt-in today (K27; see [isolation](../05-governance/04-isolation.md) and launch items ISO3 and PRI5 in the checklist (not public)).
 - **Apps** load into the hive through the programs contract. The Code service is the one separate daemon.
 - **Other hives:** linking to them is intended, not built.
 
@@ -59,7 +59,7 @@ In one paragraph:
 | Apps and their owners | [`06-apps/`](../06-apps/) |
 | Where it is going, and where your tech plugs in | [`07-upgrade-path/`](../07-upgrade-path/) |
 | Reviewing | [`08-reviewers/`](../08-reviewers/) |
-| Security and launch readiness | `09-security-and-launch/` (in the private omegahive-security repo; ask Kabir) |
+| Security and launch readiness | `09-security-and-launch/` (not public) |
 | Tests and gaps | [`10-testing/`](../10-testing/) |
 
 ## Learning tracks

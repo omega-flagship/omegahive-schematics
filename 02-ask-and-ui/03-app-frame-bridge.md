@@ -73,7 +73,7 @@ flowchart LR
 The written direction is that each app ships its own screens through the frame, and the platform UI holds none of them.
 
 - **Built:** the frame, its isolation, parts, context, picker, frame operations and host confirm, as above. `docs/FEATURES.md` lists AP12 (own interface) and AP13 (frame operations) as live (`docs/FEATURES.md:204-205`).
-- **Done in the handover round:** the life-map and case-file forms moved out of the platform UI into their closed app repositories (`docs/MODULARITY.md:49-51`). The platform keeps only an interface for them: such a program opens on the generic stage or in its own pinned frame (`hive/ui/src/forms/contract.ts:74-77`).
+- **Done in October 2026:** the life-map and case-file forms moved out of the platform UI into their closed app repositories (`docs/MODULARITY.md:49-51`). The platform keeps only an interface for them: such a program opens on the generic stage or in its own pinned frame (`hive/ui/src/forms/contract.ts:74-77`).
 - **Planned, not started:** serve those forms from their apps through the frame, then move the design canvas out of the platform UI (`docs/MODULARITY.md:60-64`). Until then, a design canvas change needs a platform release (`docs/MODULARITY.md:52`).
 - **Planned, not started:** turn Evolve and Commons Explorer into normal apps (`docs/MODULARITY.md:58`, `:65`).
 - **Planned:** contract v0.2 with out-of-process apps. Programs are imported into the hive process today (`docs/FEATURES.md:216`).

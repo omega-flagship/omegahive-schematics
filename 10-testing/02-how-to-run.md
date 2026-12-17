@@ -1,5 +1,5 @@
 # How to run each suite
-> Counts are copied from each repository's `STATUS.md` as handed over on 2026-10-10. They were not re-run for this page. Code refs are to omegahive @ 34b0fb3 unless named.
+> Counts are copied from each repository's `STATUS.md` as of 2026-10-10. They were not re-run for this page. Code refs are to omegahive @ 34b0fb3 unless named.
 
 **What this shows.** The exact toolchain, the command for each suite, and the last recorded result. Which component each suite covers is on [01-test-map.md](01-test-map.md).
 

@@ -27,4 +27,4 @@ None.
 Keep if Wake all after a crash restores the same set.
 
 ## Read next
-[03-minds/02-supervisor-drivers-sandbox](../03-minds/02-supervisor-drivers-sandbox.md), 09-security-and-launch/02-launch-readiness-checklist, incident response (in the private omegahive-security repo; ask Kabir), [08-reviewers/02-invariants, I-M](../08-reviewers/02-invariants.md#i-m-minds-and-the-supervisor).
+[03-minds/02-supervisor-drivers-sandbox](../03-minds/02-supervisor-drivers-sandbox.md), 09-security-and-launch/02-launch-readiness-checklist, incident response (not public), [08-reviewers/02-invariants, I-M](../08-reviewers/02-invariants.md#i-m-minds-and-the-supervisor).

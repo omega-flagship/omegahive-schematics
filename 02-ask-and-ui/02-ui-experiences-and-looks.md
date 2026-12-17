@@ -90,7 +90,7 @@ flowchart LR
 
 **Who said it, in a mind's chat.** Mind chats carry each message's real sender principal, and an admin's audit (or the loopback operator's whole stream) shows other people's messages. The chat labels a message "You" only when the sender is the viewer's own principal; the hive-password operator is "the operator"; anyone else is shown by their display name from the people list, which is read once per chat and only for an admin when someone else's words are present, else by their principal without `user:` (`lib/personNames.ts:30-39`; `features/dot/Chat.tsx:55-62`) *(followups PR)*. Coffee Room member names follow the same rule (`features/messages/coffee.ts:225`) *(followups PR)*.
 
-**Demo mode and guided demos.** The showreel (`?sim=1`), the guided demos and the tour run on the real page. Fixes live since the handover snapshot:
+**Demo mode and guided demos.** The showreel (`?sim=1`), the guided demos and the tour run on the real page. Fixes live since the October 2026 snapshot:
 - **The page starts when browser storage is blocked.** The setup checklist read storage outside its `try` (`features/setup/checklist.ts:96-120`) *(demo PR)*.
 - **A thread the person reopens stays open** for the rest of that demo run, instead of refolding at each step (`features/guided/play.ts:150-168`) *(followups PR)*.
 - **No mark once its element has gone.** A mark bound to an element draws on that element only, and disappears when it leaves the page, instead of ringing a different element (`features/ink/ink.ts:34`; `features/ink/InkLayer.tsx:33`) *(followups PR)*.
